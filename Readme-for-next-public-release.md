@@ -2,4 +2,95 @@
 
 ![Artboard-2-3](https://user-images.githubusercontent.com/46250921/133352216-e0a2c9b6-070b-46f7-9a6f-d3a18f0c69b1.png)
 
-Workspaces Plus is a plugin that expands the functionality of [workspaces](https://help.obsidian.md/Plugins/Workspaces) in [Obsidian](https://obsidian.md/). 
+Workspaces Plus is a plugin that expands the functionality of [workspaces](https://help.obsidian.md/Plugins/Workspaces) in [Obsidian](https://obsidian.md/).
+
+# Workspace Modes
+## What are Workspace Modes?
+Modes are a new type of Workspace that can store settings. You can think of modes as settings presets that you can switch between or toggle off and on. When you select a Mode, it will apply the associated Mode settings to your currently active workspace. Nothing else about your current workspace is changed when selecting a Mode. Your current open files, pane sizes, sidebar state, etc, will all be untouched.
+
+When you activate a Mode, all configuration changes* made while the Mode is active will be stored directly to the Mode.
+
+Native Workspaces keep track of the currently active mode. This allows you to assign a Mode to any workspace and when you load that workspace, the associate Mode will load along with it.
+
+When there are no Modes activated, the Workspaces Plus plugin will revert back to the `Global` settings state which is analogous to the way the default Obsidian settings management works. 
+
+When you first enable the `Workspace Modes` setting, the plugin will take a snapshot of your current settings and store them as the `Global` state. Any configuration changes made while the `Global` Mode is active, gets stored automatically to the `Global` settings storage within the plugin.
+
+## How do I activate a Workspace Mode?
+First, ensure that the `Workspace Mode` setting has been enabled within the Workspaces Plus plugin settings. Once enabled, a new Mode indicator will show up in the status bar which will display the currently active mode (or `Global` if no mode is active). You can click the status bar item to bring up the Mode quick switcher.
+
+There is also a command, `Open Workspaces Plus Modes`,which you can access via the command palette, hotkey, or cMenu button
+
+Lastly, there are toggles you can enable in the plugin settings to enable a sidebar ribbon button.
+
+## How do I create a Workspace Mode?
+You can create a Workspace Mode by opening the Workspace Mode switcher, entering the name for your new mode, and clicking the "Save as new mode" button (or use the keyboard shortcut shift+enter).
+
+Newly saved modes do not get activated automatically. If you want to activate and customize the new mode, open the Mode switcher and select the new Mode you just created. The Mode status bar indicator should update to reflect that you have the new mode active.
+
+In terms of order of operations, it is recommended that you create a new mode, activate the mode, and then start customizing the settings you want for that mode. This will ensure you don't pollute your `Global` state or any of your existing modes with your settings changes.
+
+## What are the use cases for Workspace Modes?
+Modes are useful for any situation where you have multiple settings that you want to quickly and easily switch between. Rather than trying to keep track of and change all of the different settings, themes, snippets, you can store your preferred settings as a Mode.
+
+One example might be to have different settings for reading vs. writing. You could create a `Reading` mode and a `Writing` mode and switch between them, as needed.
+
+In the `Reading` mode you might set:
+- `Readable line length = True`
+- `Spellcheck = False`
+- `Theme = Yin & Yang`
+- `Snippets = ["ReadingCSS"]`
+
+In the `Writing` mode you might set:
+- `Readable line length = False`
+- `Spellcheck = True`
+- `Theme = Primary`
+- `Snippets = ["WritingCSS"]`
+
+With these two modes defined, you can now apply one of these modes to your current workspace, switch between them or turn them off completely and revert to the `Global` settings state.
+
+# Sync Considerations
+## Configuration files
+- Obsidian Core Files
+	- `app.json`
+		- Contains all settings defined in the `Editor` and `Files & Links` tabs
+	- `appearance.json`
+		- Contains all settings defined in the `Appearance` tabs
+	- `workspace`
+		- Contains the current state of your workspace including currently open files, sidebar layout, and pane dimensions.
+- Obsidian Core Plugin Files
+	- `workspaces.json`
+		- Contains all of the metadata associated to your saved workspaces. 
+		- Keeps track of the the name of the most recently opened workspace.
+		- The Workspaces Plus plugin stores additional metadata into this file including:
+			- Mode workspaces contain their own copy of the native Obsidian settings
+			- Normal workspaces contain a reference to the currently active Mode
+			- Normal workspaces additionally store the state of the file explorer fold state
+- Workspaces Plus Files
+	- `data.json`
+		- This file stores the settings related to Workspaces Plus. Notable settings include:
+			- The `Global` settings state
+			- The currently active workspace name for Desktop
+			- The currently active workspace name for Mobile
+
+## Obsidian Sync Recommended Settings
+- Enable
+	- Themes and snippets
+		- This will ensure your actual themes and snippets are available across devices. Enabling this does not include active/enabled status.
+	- Core plugin settings
+		- This is required in order to get the `workspaces.json` file to sync across devices
+	- Installed community plugins
+		- This is required in order to get the Workspaces Plus `data.json` file to sync across devices
+- Disable
+	- Main Settings
+		- If you leave this enabled, sync will conflict with Workspace Mode settings and possibly cause unintended changes to your Modes
+	- Appearance Settings
+		- If you leave this enabled, sync will conflict with Workspace Mode settings and possibly cause unintended changes to your Modes
+
+## Third Party Sync Recommended Settings
+- Exclude syncing
+	- appearance.json
+	- app.json
+	- workspace
+- Include
+	- workspaces.json
