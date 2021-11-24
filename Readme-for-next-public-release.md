@@ -49,6 +49,19 @@ In the `Writing` mode you might set:
 
 With these two modes defined, you can now apply one of these modes to your current workspace, switch between them or turn them off completely and revert to the `Global` settings state.
 
+
+## What else can I do with Workspace Modes?
+Under "Per Mode Settings", you'll find an option to "Save and load left/right sidebar state" for each of your defined modes. This setting will store the state of the left and right sidebars to your modes. This will allow you to have modes that apply settings AND also change the sidebar state.
+
+An example use case might be a "Search" mode where you setup the left sidebar with a predefined search query and the right sidebar with your desired graph view settings. Now you can quickly apply the "Search" mode to bring up your desired sidebar layout and unapply the mode to return back to normal after you're done searching.
+
+# What are Workspace File Overrides?
+File overrides are a way to force a specific workspace pane to always load a specific file. You can think of these similar to "pinned" panes but they still allow you to navigate between files within that pane.
+
+By default, file overrides don't provide a ton of benefit over pinned panes. The real benefit comes from the fact that you can use simple date template strings in your override file names. This means you can set your file override to: `Daily Notes/{{date}}.md` or `Daily Notes/{{date-7d}}.md` or `Daily Notes/{{date-1y}}.md`.
+
+This is the first step towards enabling dynamic workspaces that have embedded logic rather than loading, predefined, static layouts.
+
 # Sync Considerations
 ## Configuration files
 - Obsidian Core Files
