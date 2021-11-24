@@ -55,7 +55,7 @@ Under "Per Mode Settings", you'll find an option to "Save and load left/right si
 
 An example use case might be a "Search" mode where you setup the left sidebar with a predefined search query and the right sidebar with your desired graph view settings. Now you can quickly apply the "Search" mode to bring up your desired sidebar layout and unapply the mode to return back to normal after you're done searching.
 
-# What are Workspace File Overrides?
+## What are Workspace File Overrides?
 File overrides are a way to force a specific workspace pane to always load a specific file. You can think of these similar to "pinned" panes but they still allow you to navigate between files within that pane.
 
 By default, file overrides don't provide a ton of benefit over pinned panes. The real benefit comes from the fact that you can use simple date template strings in your override file names. This means you can set your file override to: `Daily Notes/{{date}}.md` or `Daily Notes/{{date-7d}}.md` or `Daily Notes/{{date-1y}}.md`.
