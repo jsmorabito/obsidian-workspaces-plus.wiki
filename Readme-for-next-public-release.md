@@ -3,10 +3,13 @@
 ![Artboard-2-3](https://user-images.githubusercontent.com/46250921/133352216-e0a2c9b6-070b-46f7-9a6f-d3a18f0c69b1.png)
 
 Workspaces Plus is a plugin that expands the functionality of [workspaces](https://help.obsidian.md/Plugins/Workspaces) in [Obsidian](https://obsidian.md/).
-
 # Mobile Support
 Workspaces Plus now supports mobile as of version 0.4.x. A few enhancements have been made to improve the mobile experience such as:
 
+- The plugin will keep track of the currently active platform **per platform**
+	- Previously, `workspaces.json` only contained a single reference to `activeWorkspace` which meant this value was synced between devices and platforms when using sync.
+	- With Workspaces Plus enabled, `activeWorkspace` will be handled independently between mobile and desktop
+	- See the "Sync Considerations" section below for more details
 - New icons in the workspace switcher to indicate whether or not a workspace was created on mobile
 - New settings to enable sidebar ribbon icons to invoke the workspace and mode switchers
 - New buttons in the switchers that allow for saving new workspaces and modes
