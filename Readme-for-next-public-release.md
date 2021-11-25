@@ -4,6 +4,15 @@
 
 Workspaces Plus is a plugin that expands the functionality of [workspaces](https://help.obsidian.md/Plugins/Workspaces) in [Obsidian](https://obsidian.md/).
 
+# Mobile Support
+Workspaces Plus now supports mobile as of version 0.4.x. A few enhancements have been made to improve the mobile experience such as:
+
+- New icons in the workspace switcher to indicate whether or not a workspace was created on mobile
+- New settings to enable sidebar ribbon icons to invoke the workspace and mode switchers
+- New buttons in the switchers that allow for saving new workspaces and modes
+
+You may be wondering why you need workspace management on mobile. While it's true that you probably won't be creating complex pane layouts on mobile, there are other features such as Workspace Modes that can make switching between settings on mobile considerably easier and more flexible.
+
 # Workspace Modes
 ## What are Workspace Modes?
 Modes are a new type of Workspace that can store settings. You can think of modes as settings presets that you can switch between or toggle off and on. When you select a Mode, it will apply the associated Mode settings to your currently active workspace. Nothing else about your current workspace is changed when selecting a Mode. Your current open files, pane sizes, sidebar state, etc, will all be untouched.
