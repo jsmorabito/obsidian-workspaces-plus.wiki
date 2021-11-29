@@ -3,6 +3,12 @@
 ![Artboard-2-3](https://user-images.githubusercontent.com/46250921/133352216-e0a2c9b6-070b-46f7-9a6f-d3a18f0c69b1.png)
 
 Workspaces Plus is a plugin that expands the functionality of [workspaces](https://help.obsidian.md/Plugins/Workspaces) in [Obsidian](https://obsidian.md/).
+
+# Native Workspace Enhancements
+- Workspaces can now have descriptions which can be defined in the plugin settings UI and will be displayed beneath the workspace name in the quick switcher modals
+- Workspaces will now save the file explorer fold state upon workspace save. This will allow you to more effectively managed complex folder structures.
+- You can now override the filename for any of the panes in a workspace via the settings UI. See the section below, titled "What are Workspace File Overrides?" for more details.
+
 # Mobile Support
 Workspaces Plus now supports mobile as of version 0.4.x. A few enhancements have been made to improve the mobile experience such as:
 
@@ -70,7 +76,9 @@ An example use case might be a "Search" mode where you setup the left sidebar wi
 ## What are Workspace File Overrides?
 File overrides are a way to force a specific workspace pane to always load a specific file. You can think of these similar to "pinned" panes but they still allow you to navigate between files within that pane.
 
-By default, file overrides don't provide a ton of benefit over pinned panes. The real benefit comes from the fact that you can use simple date template strings in your override file names. This means you can set your file override to: `Daily Notes/{{date}}.md` or `Daily Notes/{{date-7d}}.md` or `Daily Notes/{{date-1y}}.md`.
+By default, file overrides don't provide a ton of benefit over pinned panes. The real benefit comes from the fact that you can use date template strings in your override file names. This means you can set your file override to: `Daily Notes/{{date}}.md` or `Daily Notes/{{date-7d}}.md` or `Daily Notes/{{date-1y}}.md`.
+
+The File Overrides feature has full support for Periodic Notes so if you're referencing a daily, weekly, monthly, etc note that does not exist, Workspaces Plus will attempt to create it and render it with the appropriate periodic template. You can install the Periodic Notes plugin to fully customize how periodic notes are handled.
 
 This is the first step towards enabling dynamic workspaces that have embedded logic rather than loading, predefined, static layouts.
 
