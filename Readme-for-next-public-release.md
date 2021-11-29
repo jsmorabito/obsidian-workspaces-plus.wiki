@@ -26,7 +26,7 @@ You may be wondering why you need workspace management on mobile. While it's tru
 ## What are Workspace Modes?
 Modes are a new type of Workspace that can store settings. You can think of modes as settings presets that you can switch between or toggle off and on. When you select a Mode, it will apply the associated Mode settings to your currently active workspace. Nothing else about your current workspace is changed when selecting a Mode. Your current open files, pane sizes, sidebar state, etc, will all be untouched.
 
-When you activate a Mode, all configuration changes* made while the Mode is active will be stored directly to the Mode.
+When you activate a Mode, all native Obsidian configuration changes* made while the Mode is active will be stored directly to the Mode.
 
 Native Workspaces keep track of the currently active mode. This allows you to assign a Mode to any workspace and when you load that workspace, the associate Mode will load along with it.
 
@@ -47,6 +47,9 @@ You can create a Workspace Mode by opening the Workspace Mode switcher, entering
 Newly saved modes do not get activated automatically. If you want to activate and customize the new mode, open the Mode switcher and select the new Mode you just created. The Mode status bar indicator should update to reflect that you have the new mode active.
 
 In terms of order of operations, it is recommended that you create a new mode, activate the mode, and then start customizing the settings you want for that mode. This will ensure you don't pollute your `Global` state or any of your existing modes with your settings changes.
+
+## Do Workspace Modes support saving enabled plugin status or plugin configuration items?
+Modes do not currently support changing plugin status. Modes also do not store any settings defined by plugins.
 
 ## What are the use cases for Workspace Modes?
 Modes are useful for any situation where you have multiple settings that you want to quickly and easily switch between. Rather than trying to keep track of and change all of the different settings, themes, snippets, you can store your preferred settings as a Mode.
