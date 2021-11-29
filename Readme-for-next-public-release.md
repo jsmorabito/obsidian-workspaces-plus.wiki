@@ -130,3 +130,11 @@ This is the first step towards enabling dynamic workspaces that have embedded lo
 	- workspace
 - Include
 	- workspaces.json
+
+# Troubleshooting
+
+## My settings/workspaces/etc are incorrect/missing after using the plugin
+
+If you encounter any issues, backups of your app.json, appearance.json, and workspaces.json can be found in the `<vault>/.obsidian/plugins/workspaces-plus` directory. In that directory, you'll find `appearance.json.bak` `app.json.bak` and `workspaces.json.bak` which were created whenever you first upgraded to the v0.4 version of Workspaces Plus. 
+
+With Obsidian closed, you can copy these files into `<vault>/.obsidian` and remove the .bak suffix to restore your settings back to what they were prior to upgrading to Workspaces Plus v0.4.
