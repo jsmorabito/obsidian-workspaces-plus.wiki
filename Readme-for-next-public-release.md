@@ -4,6 +4,9 @@
 
 Workspaces Plus is a plugin that expands the functionality of [workspaces](https://help.obsidian.md/Plugins/Workspaces) in [Obsidian](https://obsidian.md/).
 
+# Demo
+![workspaces-plus-v4-beta-demo](https://user-images.githubusercontent.com/89109712/144071953-2a271328-dc3c-495e-ab35-bcea8a02c883.gif)
+
 # Native Workspace Enhancements
 - Workspaces can now have descriptions which can be defined in the plugin settings UI and will be displayed beneath the workspace name in the quick switcher modals
 - Workspaces will now save the file explorer fold state upon workspace save. This will allow you to more effectively managed complex folder structures.
