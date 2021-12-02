@@ -26,7 +26,7 @@ Workspaces Plus is a plugin that expands the functionality of [workspaces](https
 	7. [Workspace Styling](https://github.com/nothingislost/obsidian-workspaces-plus/wiki/Readme-for-next-public-release/_release#37-workspace-styling)
 	8. [Plugin Options](https://github.com/nothingislost/obsidian-workspaces-plus/wiki/Readme-for-next-public-release/_release#38-plugin-options)
 	9. [Mobile Support](https://github.com/nothingislost/obsidian-workspaces-plus/wiki/Readme-for-next-public-release/_release#39-mobile-support)
-       10. [Other Features](https://github.com/nothingislost/obsidian-workspaces-plus/wiki/Readme-for-next-public-release/_release#310-other-features)
+      10. [Other Features](https://github.com/nothingislost/obsidian-workspaces-plus/wiki/Readme-for-next-public-release/_release#310-other-features)
 4. [Sync Considerations](https://github.com/nothingislost/obsidian-workspaces-plus/wiki/Readme-for-next-public-release/_release#4-sync-considerations)
 5. [Troubleshooting](https://github.com/nothingislost/obsidian-workspaces-plus/wiki/Readme-for-next-public-release/_release#5-troubleshooting)
 6. [Extra](https://github.com/nothingislost/obsidian-workspaces-plus/wiki/Readme-for-next-public-release/_release#6-extra)
