@@ -6,7 +6,7 @@ Workspaces Plus is a plugin that expands the functionality of [workspaces](https
 
 > :warning: Obsidian's core workspace plugin must be activated for Workspaces Plus to work properly
 
-> :warning: Sync user's (Obsidian Sync or Third Party) see Sync Considerations section
+> :warning: Sync user's (Obsidian Sync or Third Party) see [Sync Considerations section](https://github.com/nothingislost/obsidian-workspaces-plus/wiki/Readme-for-next-public-release/_release#4-sync-considerations)
 
 # Table of Contents
 1. [Demo](https://github.com/nothingislost/obsidian-workspaces-plus/wiki/Readme-for-next-public-release#1-demo)
