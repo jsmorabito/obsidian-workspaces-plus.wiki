@@ -2,7 +2,7 @@
 
 ![Artboard-2-3](https://user-images.githubusercontent.com/46250921/133352216-e0a2c9b6-070b-46f7-9a6f-d3a18f0c69b1.png)
 
-Workspaces Plus is a plugin that expands the functionality of [workspaces](https://help.obsidian.md/Plugins/Workspaces) in [Obsidian](https://obsidian.md/).
+Workspaces Plus is a plugin that expands the functionality of [workspaces](https://help.obsidian.md/Plugins/Workspaces) in [Obsidian](https://obsidian.md/). It is being developed by [Johnny ✨](https://github.com/jsmorabito) and [Nothingislost](https://github.com/nothingislost). The Workspace Picker and Modal are based off of [Obsidian Theme Picker](https://github.com/kenset/obsidian-theme-picker) by [Kenset](https://github.com/kenset). Share feedback, issues, and ideas on [github](https://github.com/nothingislost/obsidian-workspaces-plus/issues), with our [Workspaces Plus feedback survey](https://airtable.com/shrETC7GS1MOYSTAI), or tag the authors on Discord!
 
 > :warning: Obsidian's core workspace plugin must be activated for Workspaces Plus to work properly
 
@@ -31,9 +31,7 @@ Workspaces Plus is a plugin that expands the functionality of [workspaces](https
 5. [Troubleshooting](https://github.com/nothingislost/obsidian-workspaces-plus/wiki/Readme-for-next-public-release/_release#5-troubleshooting)
 6. [Extra](https://github.com/nothingislost/obsidian-workspaces-plus/wiki/Readme-for-next-public-release/_release#6-extra)
 7. [Installation](https://github.com/nothingislost/obsidian-workspaces-plus/wiki/Readme-for-next-public-release/_release#7-installation)
-8. [Feedback](https://github.com/nothingislost/obsidian-workspaces-plus/wiki/Readme-for-next-public-release/_release#8-feedback)
-9. [Credits](https://github.com/nothingislost/obsidian-workspaces-plus/wiki/Readme-for-next-public-release/_release#9-credits)
-10. [Changelog](https://github.com/nothingislost/obsidian-workspaces-plus/wiki/Readme-for-next-public-release/_release#10-changelog)
+8. [Changelog](https://github.com/nothingislost/obsidian-workspaces-plus/wiki/Readme-for-next-public-release/_release#10-changelog)
 
 
 # 1. Demo
@@ -281,14 +279,7 @@ right: 2em !important;
 -   Copy over `main.js`, `styles.css`, `manifest.json` to your vault `VaultFolder/.obsidian/plugins/obsidian-workspaces-plus/`.
 -   via Obsidian Community Plugins browser
 
-# 8. Feedback
-Share feedback, issues, and ideas on [github](https://github.com/nothingislost/obsidian-workspaces-plus/issues), with our [Workspaces Plus feedback survey](https://airtable.com/shrETC7GS1MOYSTAI), or tag the authors on Discord!
-
-# 9. Credits
--   This plugin is being developed by [Johnny ✨](https://github.com/jsmorabito) and [Nothingislost](https://github.com/nothingislost)
--   Workspace Picker and Modal based off of [Obsidian Theme Picker](https://github.com/kenset/obsidian-theme-picker) by [Kenset](https://github.com/kenset)
-
-# 10. Changelog
+# 8. Changelog
 -   0.3.1
     -   Fix bug in workspace rename logic which was preventing hotkey reassignment
 -   0.3.0
