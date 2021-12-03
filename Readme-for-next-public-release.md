@@ -46,24 +46,42 @@ You can create a workspace through either the Workspace Picker or the Workspace 
 
 ## 2.2 Rename Workspace
 With the Workspace Switcher modal or Workspace Picker open:
-a) click the pencil icon on the line of the workspace whose name you want to change or
-b) press `ctrl + enter` to rename the currently selected workspace in the list
-c) press `enter` on the keyboard or click outside of the input field to save the new workspace name
+ 1. click the pencil icon on the line of the workspace whose name you want to change or
+ 2. press `ctrl + enter` to rename the currently selected workspace in the list
+ 3. press `enter` on the keyboard or click outside of the input field to save the new workspace name
 
 ## 2.3 Delete Workspace
 With the Workspace Switcher modal or Workspace Picker open:
-a) click the trash can icon next to the workspaces name or 
-b) press `shift-delete` while the workspace is selected in the menu to delete
+ 1. click the trash can icon next to the workspaces name or 
+ 2. press `shift-delete` while the workspace is selected in the menu to delete
 
 ## 2.4 Open Workspace
-1.  Open the Workspace Switcher via hotkey or click on the workspace icon or name in status bar to open the Workspace Picker
-2.  You can open a workspace by clicking on it with your mouse or by pressing enter after navigating to it with the up/down arrows on your keyboard
+**With Workspace Modal Switcher**
+  1. Open the Workspace Modal Switcher with the hotkey defined in Obsidians Hotkey settings or the Workspaces icon in the side ribbon (must be activated in Workspaces Plus plugin options)
+  2. Click on desired workspace in the list to open or
+  3. Navigate to desired workspace in list with arrow keys and open with `enter`
+
+**With Workspace Picker**
+  1. Click on Workspace Picker button (located in status bar)
+  2. Click on desired workspace in the list to open or
+  3. Navigate to desired workspace in list with arrow keys and open with `enter`
+
+**With Hotkey**
+  1. Find your workspace in Obsidians Hotkeys tab in the settings menu and set a hotkey to open your desired workspace
+  2. Open workspace via your custom hotkey
+
+**With Command Button**
+  
+The following community plugins allow you to add commands to different parts of Obsidians interface:
+ - https://github.com/phibr0/obsidian-customizable-sidebar
+ - https://github.com/kometenstaub/customizable-page-header-buttons
+ - https://github.com/kzhovn/obsidian-customizable-menu
 
 ## 2.5 Save Workspace
 -   By default, workspaces are not automatically saved when switched
--   You can save a workspace with `shift-click` on the workspace icon or name in the status bar
--   From either switcher menu you can use `shift-enter` to save your current active workspace or `alt-enter` to save your current active workspace and switch to the new one you have selected
--   In the Plugin Options menu (located in Obsidians settings) you can toggle on a setting which will automatically save the active workspace on switch
+- If you would like workspaces to automatically save when switching you can toggle this setting on in the Workspaces Plus plugin options menu
+-   To manually save a workspace, you can `shift-click` on the workspace picker button in the status bar
+-   From either the Workspace Switcher modal or Workspace Picker menu you can use `shift-enter` to save your current active workspace or `alt-enter` to save your current active workspace and switch to the new one you have selected
 
 # 3. Features
 ## 3.1 Workspace Picker
@@ -135,6 +153,7 @@ An example use case might be a "Search" mode where you setup the left sidebar wi
 
 ## 3.5 Workspace Descriptions
 Workspaces can now have descriptions which can be defined in the plugin settings UI and will be displayed beneath the workspace name in the quick switcher modals
+
 ## 3.6 Workspace File Overrides
 File overrides are a way to force a specific workspace pane to always load a specific file. You can think of these similar to "pinned" panes but they still allow you to navigate between files within that pane.
 
@@ -145,15 +164,34 @@ The File Overrides feature has full support for Periodic Notes so if you're refe
 This is the first step towards enabling dynamic workspaces that have embedded logic rather than loading, predefined, static layouts.
 
 ## 3.7 Workspace Styling
--   Workspaces Plus adds a data attribute to the HTML document body which can be used to set workspace specific styling
-    -   The data attribute is body[data-workspace-name="My Workspace"]
-    -   The attribute will be updated upon the loading of any new workspace
-- [Obsidian Workspaces status-bar styling · GitHub](https://gist.github.com/jplattel/42b57ff52c867e7104bf34f4e925bb94)
-- [What might per workspace CSS look like? · Issue #24 · nothingislost/obsidian-workspaces-plus · GitHub](https://github.com/nothingislost/obsidian-workspaces-plus/issues/24)
+ Workspaces Plus adds a data attribute to the HTML document body which can be used to set workspace specific styling
+    
+- The data attribute is body[data-workspace-name="My Workspace"]
+- The attribute will be updated upon the loading of any new workspace
+- to see an example, check out [this snippet](https://gist.github.com/jplattel/42b57ff52c867e7104bf34f4e925bb94) from [jplattel](https://github.com/jplattel) customizing the status bar and workspace picker menu:
+
+![](https://camo.githubusercontent.com/344f0ca9b77a678206ec525f5e12cf0cb9ae0235a895b578d660b8920d36ad68/68747470733a2f2f696d616765732e6a706c617474656c2e6e6c2f323032312f30392f33333363343031396530366633326335393138316536633433653135653533352e706e67)
+
 ## 3.8 Plugin Options
+**Quick Switcher Settings**
 - Toggle keyboard shortcuts on/off for Workspace Picker
 - Toggle workspace delete confirmation on/off
-- Set default workspace switch behavior to always save when switching
+- Show Workspace Sidebar ribbon Icon
+- Hide the native Workspace sidebar ribbon Icon
+- Show Workspace Mode Sidebar Icon
+
+**Workspace Enhancements**
+- Toggle Workspace Modes on/off
+- Toggle auto-save current workspace on layout change on/off
+- Toggle respect system dark mode setting on/off
+- Toggle Auto reload Obsidian on Live Preview setting change on/off
+
+**Per Workspace Settings**
+- add a workspace description
+- add file overrides
+
+**Per Mode Settings** [Coming soon]
+
 ## 3.9 Mobile Support
 Workspaces Plus now supports mobile as of version 0.4.x. A few enhancements have been made to improve the mobile experience such as:
 
