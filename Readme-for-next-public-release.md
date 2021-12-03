@@ -45,10 +45,15 @@ You can create a workspace through either the Workspace Picker or the Workspace 
 2.  Use `shift-enter` to create the new workspace
 
 ## 2.2 Rename Workspace
-Rename workspaces from the picker or modal by clicking on the pencil icon next to the workspace name
+With the Workspace Switcher modal or Workspace Picker open:
+a) click the pencil icon on the line of the workspace whose name you want to change or
+b) press `ctrl + enter` to rename the currently selected workspace in the list
+c) press `enter` on the keyboard or click outside of the input field to save the new workspace name
 
 ## 2.3 Delete Workspace
-Workspaces can be deleted by either using the trach can icon next to the workspaces name or pressing the shortcut `shift-delete` while the workspace is selected in the menu
+With the Workspace Switcher modal or Workspace Picker open:
+a) click the trash can icon next to the workspaces name or 
+b) press `shift-delete` while the workspace is selected in the menu to delete
 
 ## 2.4 Open Workspace
 1.  Open the Workspace Switcher via hotkey or click on the workspace icon or name in status bar to open the Workspace Picker
