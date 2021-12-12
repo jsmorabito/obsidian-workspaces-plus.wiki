@@ -87,12 +87,12 @@ The following community plugins allow you to add commands to different parts of 
 ## 3.1 Workspace Picker
 - switch, delete, rename, and create new workspaces
 
-[![](https://user-images.githubusercontent.com/46250921/133325287-94a36543-f0ee-4956-9ad5-91c572e5b3c4.png)](https://user-images.githubusercontent.com/46250921/133325287-94a36543-f0ee-4956-9ad5-91c572e5b3c4.png)
+![](https://publish-01.obsidian.md/access/70f23c87967b8f6b436a8fe047835cec/Attachments/Artboard-3-2.png)
 ## 3.2 Workspace Switcher Modal
 -   open with assignable hotkey
 -   switch, delete, rename, and create new workspaces
 
-[![](https://user-images.githubusercontent.com/46250921/133325396-bc429aa5-696f-4e44-8e78-4a9bd504867e.png)](https://user-images.githubusercontent.com/46250921/133325396-bc429aa5-696f-4e44-8e78-4a9bd504867e.png)
+![](https://publish-01.obsidian.md/access/70f23c87967b8f6b436a8fe047835cec/Attachments/Artboard-5.png)
 ## 3.3 Hotkeys
 - open Workspaces Plus switcher modal
 - open specific workspace by name
